@@ -51,48 +51,44 @@ export default function Home() {
 
       <main>
         <section className="about section hidden">
-          <h2 className="section-title">About Me</h2>
+          <h2 className="section-title">自己紹介</h2>
           <div className="card-container">
             <div className="card">
               <div className="icon">✨</div>
-              <h3>得意なこと</h3>
-              <p>イラストを描くこと</p>
-            </div>
-            <div className="card">
-              <div className="icon">🎨</div>
-              <h3>興味があること</h3>
-              <p>様々なジャンルのクリエイティブ活動</p>
+              <p>得意なことはイラストを描くことで、興味があることは様々なジャンルのクリエイティブ活動です。</p>
             </div>
           </div>
         </section>
 
         <section className="ai section hidden">
-          <h2 className="section-title">AI & Me</h2>
+          <h2 className="section-title">自分にとってAIとはどういう存在か</h2>
           <div className="content-wrapper">
             <div className="text-block">
-              <h3>自分にとってAIとは？</h3>
-              <p className="highlight-text">「自分の右腕のような存在」</p>
+              <p className="highlight-text">自分の右腕のような存在です。</p>
             </div>
+          </div>
+        </section>
+
+        <section className="ai section hidden">
+          <h2 className="section-title">今後AIとどう向き合いたいか</h2>
+          <div className="content-wrapper">
             <div className="text-block">
-              <h3>今後どう向き合いたいか？</h3>
-              <p>
-                自分の体の一部として、そこにある事が当然のように向き合いたいです。
-              </p>
+              <p>自分の体の一部として、そこにある事が当然のように向き合いたいです。</p>
             </div>
           </div>
         </section>
 
         <section className="goals section hidden">
-          <h2 className="section-title">My Goals in this Class</h2>
+          <h2 className="section-title">この授業を通して、どんなことに挑戦したいか</h2>
           <ul className="goal-list">
             <li>
               <span className="check-icon">🚀</span>
-              <p>思いついたアプリをすぐに作りたい</p>
+              <p>思いついたアプリをすぐに作りたいです。</p>
             </li>
             <li>
               <span className="check-icon">🔍</span>
               <p>
-                多言語のコンテンツを調べなければ纏められないような、ニッチで専門的なことを簡単に調べてみたい
+                多言語のコンテンツを調べなければ纏められないようなニッチで専門的なことを簡単に調べてみたいです。
               </p>
             </li>
           </ul>
@@ -107,8 +103,8 @@ export default function Home() {
       <div className="fixed bottom-8 right-8 z-50">
         <Dialog>
           <DialogTrigger asChild>
-            <button className="bg-white hover:bg-gray-100 p-2 rounded-full shadow-[0_10px_25px_rgba(0,0,0,0.15)] transition-transform hover:scale-110 flex items-center justify-center border-4 border-[#d4a017] w-16 h-16">
-              <Image src="/dice-app-icon.png" alt="Dice App Icon" width={48} height={48} className="rounded-full object-cover" />
+            <button className="bg-white hover:bg-gray-100 p-2 rounded-full shadow-[0_10px_25px_rgba(0,0,0,0.15)] transition-transform hover:scale-110 flex items-center justify-center border-4 border-[#d4a017] w-32 h-32">
+              <Image src="/dice-app-icon.png" alt="Dice App Icon" width={112} height={112} className="rounded-full object-cover" />
             </button>
           </DialogTrigger>
           <DialogContent className="sm:max-w-[600px] bg-[#f8f9fa] max-h-[90vh] overflow-y-auto">
