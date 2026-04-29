@@ -22,14 +22,14 @@ export default function Home() {
     const observer = new IntersectionObserver((entries, observer) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("show")
+          entry.target.classList.add("reveal-show")
           observer.unobserve(entry.target) // 一度表示されたら監視を解除
         }
       })
     }, observerOptions)
 
     // 監視対象の要素を取得してObserverに登録
-    const hiddenElements = document.querySelectorAll(".hidden")
+    const hiddenElements = document.querySelectorAll(".reveal-hidden")
     hiddenElements.forEach((el) => observer.observe(el))
 
     return () => {
@@ -45,12 +45,20 @@ export default function Home() {
             <img src="/avatar.jpg" alt="A.J. Avatar" className="avatar" />
           </div>
           <h1 className="name">A.J.</h1>
-          <p className="subtitle">Creative Illustrator</p>
+          <p className="subtitle mb-4">Creative Illustrator</p>
+          <div className="flex gap-6 justify-center mt-2">
+            <a href="https://x.com/JanadoNovel" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-blue-500 font-medium transition-colors">
+              X (Twitter)
+            </a>
+            <a href="https://ajofficial.booth.pm/" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-red-500 font-medium transition-colors">
+              BOOTH
+            </a>
+          </div>
         </div>
       </header>
 
       <main>
-        <section className="about section hidden">
+        <section className="about section reveal-hidden">
           <h2 className="section-title">自己紹介</h2>
           <div className="card-container">
             <div className="card">
@@ -60,7 +68,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="ai section hidden">
+        <section className="ai section reveal-hidden">
           <h2 className="section-title">自分にとってAIとはどういう存在か</h2>
           <div className="content-wrapper">
             <div className="text-block">
@@ -69,7 +77,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="ai section hidden">
+        <section className="ai section reveal-hidden">
           <h2 className="section-title">今後AIとどう向き合いたいか</h2>
           <div className="content-wrapper">
             <div className="text-block">
@@ -78,7 +86,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="goals section hidden">
+        <section className="goals section reveal-hidden">
           <h2 className="section-title">この授業を通して、どんなことに挑戦したいか</h2>
           <ul className="goal-list">
             <li>
@@ -103,8 +111,8 @@ export default function Home() {
       <div className="fixed bottom-8 right-8 z-50">
         <Dialog>
           <DialogTrigger asChild>
-            <button className="bg-white hover:bg-gray-100 p-2 rounded-full shadow-[0_10px_25px_rgba(0,0,0,0.15)] transition-transform hover:scale-110 flex items-center justify-center border-4 border-[#d4a017] w-32 h-32">
-              <Image src="/dice-app-icon.png" alt="Dice App Icon" width={112} height={112} className="rounded-full object-cover" />
+            <button className="bg-white hover:bg-gray-100 p-2 rounded-full shadow-[0_10px_25px_rgba(0,0,0,0.15)] transition-transform hover:scale-110 flex items-center justify-center border-4 border-[#d4a017] w-24 h-24">
+              <Image src="/dice-app-icon.png" alt="Dice App Icon" width={80} height={80} className="rounded-full object-cover" />
             </button>
           </DialogTrigger>
           <DialogContent className="sm:max-w-[600px] bg-[#f8f9fa] max-h-[90vh] overflow-y-auto">

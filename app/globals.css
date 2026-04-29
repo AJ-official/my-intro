@@ -365,13 +365,13 @@ footer {
     to { opacity: 1; transform: translateY(0); }
 }
 
-.hidden {
+.reveal-hidden {
     opacity: 0;
     transform: translateY(50px);
     transition: opacity 1s cubic-bezier(0.2, 0.8, 0.2, 1), transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-.show {
+.reveal-show {
     opacity: 1;
     transform: translateY(0);
 }
