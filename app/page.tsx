@@ -44,7 +44,7 @@ export default function Home() {
           <div className="avatar-container">
             <img src="/avatar.jpg" alt="A.J. Avatar" className="avatar" />
           </div>
-          <h1 className="name">Hi, I'm A.J.</h1>
+          <h1 className="name">A.J.</h1>
           <p className="subtitle">Creative Illustrator</p>
         </div>
       </header>
@@ -107,8 +107,8 @@ export default function Home() {
       <div className="fixed bottom-8 right-8 z-50">
         <Dialog>
           <DialogTrigger asChild>
-            <button className="bg-white hover:bg-gray-100 text-gray-800 font-bold py-4 px-4 rounded-full shadow-[0_10px_25px_rgba(0,0,0,0.15)] transition-transform hover:scale-110 flex items-center justify-center border-4 border-[#d4a017]">
-              <Dices className="w-8 h-8 text-[#d4a017]" />
+            <button className="bg-white hover:bg-gray-100 p-2 rounded-full shadow-[0_10px_25px_rgba(0,0,0,0.15)] transition-transform hover:scale-110 flex items-center justify-center border-4 border-[#d4a017] w-16 h-16">
+              <Image src="/dice-app-icon.png" alt="Dice App Icon" width={48} height={48} className="rounded-full object-cover" />
             </button>
           </DialogTrigger>
           <DialogContent className="sm:max-w-[600px] bg-[#f8f9fa] max-h-[90vh] overflow-y-auto">
